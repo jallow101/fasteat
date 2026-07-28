@@ -1,0 +1,12 @@
+osmnx
+simpy
+pandas
+numpy
+lightgbm
+pulp
+fastapi
+uvicorn
+pydantic
+streamlit
+pydeck
+pytest
