@@ -1,0 +1,18 @@
+.idea/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# generated/cached data - regenerable, don't commit
+data/osm/*.graphml
+data/osm/*.geojson
+data/osm/*.csv
+data/simulated/
+
+# trained model artifacts
+artifacts/*.txt
+artifacts/*.joblib
+artifacts/*.pkl
+
+*.db

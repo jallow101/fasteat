@@ -1,12 +1,27 @@
-osmnx
-simpy
-pandas
-numpy
-lightgbm
-pulp
-fastapi
-uvicorn
-pydantic
-streamlit
-pydeck
-pytest
+# NOTE: your .venv is on Python 3.14 (very new - released ~Oct 2025). numpy
+# and pandas confirmed 3.14-compatible. The geospatial stack that osmnx
+# depends on (shapely, pyproj, and friends) is historically the slowest to
+# ship Windows wheels for a brand-new Python version - if `pip install`
+# fails on osmnx with a build/compile error (not just "no matching
+# distribution"), the fix isn't to debug the compiler error, it's to
+# recreate .venv with Python 3.12 instead. See README.md.
+
+osmnx>=2.1.1
+networkx>=3.0
+simpy>=4.1
+pandas>=2.2
+numpy>=2.2
+lightgbm>=4.7
+pulp>=2.8
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.9
+streamlit>=1.38
+pydeck>=0.9
+pytest>=8.0
+scikit-learn>=1.7
+
+# added for later phases (DB + config, not needed for the baseline yet)
+pyarrow>=18.0
+sqlalchemy>=2.0
+python-dotenv>=1.0
